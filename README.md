@@ -1,6 +1,6 @@
 # Hi I'm Yash Bhilare👋
 
-###**Aspiring AI Engineer | Python Developer**
+###Aspiring AI Engineer | Python Developer
 
 **About me**
 
