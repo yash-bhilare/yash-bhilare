@@ -1,3 +1,4 @@
+![Banner](banner.jpg)
 # Hi I'm Yash Bhilare👋
 
 **Aspiring AI Engineer | Python Developer**
@@ -9,5 +10,3 @@ I'm passionate about Artificial Intelligence, Machine Learning, and building int
 - 🌱 Currently learning Python Machine Learning, and Deep Learning.
 - 🤖 Exploring Generative AI, LLMs, and RAG.
 - 🧑‍💻 Building projects to improve my practical coding skills
--  Pronouns: ...
--->
