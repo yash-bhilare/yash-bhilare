@@ -17,6 +17,10 @@ I'm passionate about Artificial Intelligence, Machine Learning, and building int
 
 ![Skills](https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,fastapi)
 
+`Python` · `C++` · `PyTorch` · `TensorFlow` · `scikit-learn` · `FastAPI`
+
 ### Tools
 
 ![Tools](https://skillicons.dev/icons?i=vscode,git,github,anaconda)
+
+`VS Code` · `Git` · `GitHub` · `Anaconda`
